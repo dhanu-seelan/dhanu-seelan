@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Dhana Seelan
+# Hi there 👋, I'm Danaseelan_G
 
 ## 👨‍💻 About Me
 
